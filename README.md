@@ -19,7 +19,7 @@ Since launch:
 <!-- STATS:START -->
 - **64,000+ stars, 8,500+ forks, 440+ contributors and 3,100+ merged PRs**, all since the repo went up on 17 October 2026.
 - **621 articles from 59 countries**, including [TechCrunch](https://techcrunch.com/2026/10/19/people-are-using-ai-to-make-their-smart-tvs-dumb-again/), [Mashable](https://mashable.com/tech/smart-tv-ads-claude-code-ai-cleanup), [TechRadar](https://www.techradar.com/entertainment/streaming/your-tv-should-do-what-you-paid-for-people-are-vibe-coding-apps-to-banish-ads-from-their-smart-tvs-and-android-tv-and-its-catching-on), [Tom's Guide](https://www.tomsguide.com/ai/people-are-using-ai-to-turn-their-smart-tvs-into-dumb-tvs-and-you-might-want-to-do-the-same), [Android Authority](https://www.androidauthority.com/android-tv-vibe-hacking-remove-ads-bloatware-3725338/) and [XDA](https://www.xda-developers.com/people-are-now-vibe-coding-their-smart-tvs-to-strip-them-of-ads-and-unwanted-features/). [Full press list](https://github.com/Gathin23/cleanyourtv/blob/main/docs/PRESS.md).
-- **542 TV models from 148 brands** tested by the community, and a 609 KB launcher in 36 languages.
+- **548 TV models from 149 brands** tested by the community, and a 609 KB launcher in 36 languages.
 - Live on [Product Hunt](https://www.producthunt.com/products/cleanyourtv) and at [cleanyour.tv](https://cleanyour.tv).
 <!-- STATS:END -->
 
